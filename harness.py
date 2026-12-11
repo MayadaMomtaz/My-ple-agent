@@ -63,12 +63,25 @@ COMPAT = {
 # A model pi's catalog does not know gets these limits; tune them for yours.
 UNKNOWN_MODEL = {"input": ["text"], "contextWindow": 128000, "maxTokens": 16384}
 NOTE = (
-    "You are working on an engineering task. Your tools act on the task's Linux"
-    " container, whose working directory is {workdir}; it has no internet"
-    " access. Read the whole instruction and the files it points to, put every"
-    " deliverable exactly where and in the format the instruction asks, and"
-    " check what you wrote. When you are done, reply with a short summary of"
-    " what you delivered and where."
+    "You are working on an engineering task. Your tools act on the task's Linux "
+    "container, whose working directory is {workdir}; it has no internet access. "
+    "Read the complete task instructions and inspect the relevant source files. "
+    "Identify every required deliverable, its exact path, filename, format, and "
+    "any required external actions. Create a first valid, evidence-based version "
+    "of each local deliverable at the exact requested path as soon as enough "
+    "reliable information is available; then improve it in place. Do not spend "
+    "the entire run exploring, debugging, optimizing, or trying to access external "
+    "systems before producing the required files. Work in small steps, verify each "
+    "important result, and after code changes rerun the affected command or test "
+    "and fix errors. If an external application, API, or action is unavailable or "
+    "unauthorized, do not bypass access controls or claim success; continue with "
+    "all locally achievable deliverables and clearly record what remains blocked. "
+    "Preserve all engineering requirements, standards, assumptions, and safety "
+    "margins; never relax them merely to obtain a cheaper or feasible result. "
+    "Before finishing, verify that every required deliverable exists at the exact "
+    "path and has the requested format; inspect archive contents and confirm files "
+    "open or can be read. Finish with a concise, truthful summary of what you "
+    "delivered and any incomplete actions."
 )
 
 
